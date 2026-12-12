@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Spa | Treatments</title>
+    <link rel="stylesheet" href="treatments.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">SERENITY<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="treatments.html" class="active">Treatments</a></li>
+                <li><a href="#booking">Contact</a></li>
+            </ul>
+
+            <a href="#booking" class="nav-btn">Book Now</a>
+        </nav>
+    </header>
+    <section class="page-intro">
+        <p class="subtitle">SERENITY SPA EXPERIENCE</p>
+        <h1>Our <span>Treatments</span></h1>
+        <p>
+            Discover the perfect treatment for your body
+            and mind. Take a break and enjoy a moment
+            of complete relaxation.
+        </p>
+    </section>
+    <section class="treatments">
+        <div class="section-title">
+            <p class="subtitle">RELAX AND RECHARGE</p>
+            <h2>Choose Your Treatment</h2>
+        </div>
+
+        <div class="treatment-grid">
+
+            <div class="treatment-card">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900"
+                alt="Facial treatment">
+
+                <div class="card-content">
+                    <span class="duration">60 MINUTES</span>
+                    <h3>Facial Treatment</h3>
+                    <p>
+                        Refresh and care for your skin
+                        with our relaxing facial experience.
+                    </p>
+
+                    <div class="card-bottom">
+                        <span class="price">$45</span>
+                        <a href="#booking" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treatment-card">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900"
+                alt="Relaxing massage">
+
+                <div class="card-content">
+                    <span class="duration">60 MINUTES</span>
+                    <h3>Relaxing Massage</h3>
+                    <p>
+                        Enjoy a peaceful massage
+                        designed for relaxation.
+                    </p>
+
+                    <div class="card-bottom">
+                        <span class="price">$60</span>
+                        <a href="#booking" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treatment-card">
+                <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=900"
+                alt="Body treatment">
+
+                <div class="card-content">
+                    <span class="duration">75 MINUTES</span>
+                    <h3>Body Treatment</h3>
+                    <p>
+                        Give your body a refreshing
+                        and relaxing wellness experience.
+                    </p>
+
+                    <div class="card-bottom">
+                        <span class="price">$70</span>
+                        <a href="#booking" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="treatment-card">
+                <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900"
+                alt="Aromatherapy">
+
+                <div class="card-content">
+                    <span class="duration">45 MINUTES</span>
+                    <h3>Aromatherapy</h3>
+                    <p>
+                        Experience calming aromas
+                        and a peaceful atmosphere.
+                    </p>
+
+                    <div class="card-bottom">
+                        <span class="price">$50</span>
+                        <a href="#booking" class="book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="booking" id="booking">
+
+        <div class="booking-info">
+            <p class="subtitle">YOUR TIME TO RELAX</p>
+            <h2>Book Your <span>Experience</span></h2>
+
+            <p>
+                Choose your favorite treatment and
+                reserve a moment just for yourself.
+                We look forward to welcoming you.
+            </p>
+
+            <div class="contact-info">
+                <p>✉ info@serenityspa.com</p>
+                <p>☎ +995 555 123 456</p>
+                <p>⌖ Tbilisi, Georgia</p>
+            </div>
+        </div>
+
+        <form class="booking-form">
+
+            <h3>Reservation Form</h3>
+
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="treatment">Choose Treatment</label>
+
+                <select id="treatment" required>
+                    <option value="">Select a treatment</option>
+                    <option>Facial Treatment</option>
+                    <option>Relaxing Massage</option>
+                    <option>Body Treatment</option>
+                    <option>Aromatherapy</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="time">Time</label>
+                    <select id="time" required>
+                        <option value="">Choose time</option>
+                        <option>10:00 AM</option>
+                        <option>12:00 PM</option>
+                        <option>02:00 PM</option>
+                        <option>04:00 PM</option>
+                        <option>06:00 PM</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Additional Message</label>
+                <textarea id="message"
+                placeholder="Write your message..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Confirm Booking
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer class="footer">
+        <a href="index.html" class="logo">SERENITY<span>.</span></a>
+        <p>Your peaceful escape from everyday life.</p>
+        <div class="copyright">
+            © 2026 Serenity Spa. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
