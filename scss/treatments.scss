@@ -26,6 +26,9 @@ body {
 a {
     text-decoration: none;
 }
+
+// HEADER
+
 .header {
     padding: 25px 8%;
 
@@ -67,9 +70,17 @@ a {
             color: $white;
             padding: 13px 25px;
             font-size: 13px;
+            transition: .3s;
+
+            &:hover {
+                background: $dark;
+            }
         }
     }
 }
+
+// PAGE INTRO
+
 .page-intro {
     min-height: 350px;
     background: #eee7df;
@@ -104,6 +115,9 @@ a {
     letter-spacing: 3px;
     margin-bottom: 20px;
 }
+
+// TREATMENTS
+
 .treatments {
     padding: 100px 8%;
 
@@ -166,6 +180,8 @@ a {
                     display: flex;
                     justify-content: space-between;
                     align-items: center;
+                    flex-wrap: wrap;
+                    gap: 15px;
 
                     .price {
                         font-family: 'Playfair Display', serif;
@@ -184,11 +200,29 @@ a {
                             background: $primary;
                         }
                     }
+
+                    .text-link {
+                        display: inline-block;
+                        color: $primary;
+                        font-size: 13px;
+                        position: relative;
+                        z-index: 2;
+                        cursor: pointer;
+                        transition: .3s;
+
+                        &:hover {
+                            color: $dark;
+                            text-decoration: underline;
+                        }
+                    }
                 }
             }
         }
     }
 }
+
+// BOOKING
+
 .booking {
     padding: 110px 8%;
     background: #eee7df;
@@ -295,6 +329,8 @@ a {
     }
 }
 
+// FOOTER
+
 .footer {
     background: $dark;
     color: $white;
@@ -325,6 +361,8 @@ a {
     }
 }
 
+// TABLET
+
 @media (max-width: 800px) {
     .header {
         padding: 20px 5%;
@@ -347,6 +385,8 @@ a {
         gap: 45px;
     }
 }
+
+// MOBILE
 
 @media (max-width: 600px) {
     .treatments {
@@ -376,5 +416,9 @@ a {
 
     .page-intro {
         min-height: 300px;
+    }
+
+    .card-bottom {
+        justify-content: flex-start;
     }
 }
