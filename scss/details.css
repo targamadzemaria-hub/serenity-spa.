@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #faf7f2;
+  color: #49382c;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #faf7f2;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  color: #49382c;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+.logo span {
+  color: #a88768;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #49382c;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #a88768;
+}
+
+.detail-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+}
+.detail-hero .subtitle {
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+.detail-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 65px;
+  font-weight: 400;
+}
+.detail-hero h1 span {
+  color: #e4c8a8;
+  font-style: italic;
+}
+.detail-hero p:last-child {
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+.facial-hero {
+  background-image: linear-gradient(rgba(55, 40, 29, 0.5), rgba(55, 40, 29, 0.5)), url("https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=80");
+}
+
+.massage-hero {
+  background-image: linear-gradient(rgba(55, 40, 29, 0.5), rgba(55, 40, 29, 0.5)), url("https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1600&q=80");
+}
+
+.body-hero {
+  background-image: linear-gradient(rgba(55, 40, 29, 0.5), rgba(55, 40, 29, 0.5)), url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80");
+}
+
+.detail-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  padding: 90px 10%;
+}
+
+.detail-image img {
+  width: 100%;
+  height: 480px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 5px;
+}
+
+.detail-text .subtitle {
+  color: #a88768;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+.detail-text h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 25px;
+}
+.detail-text > p:not(.subtitle) {
+  color: #817469;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.details-list {
+  background: #f0e8dd;
+  padding: 22px;
+  margin: 25px 0;
+  line-height: 2.2;
+  font-size: 14px;
+}
+
+.detail-button {
+  display: inline-block;
+  background: #765b46;
+  color: white;
+  text-decoration: none;
+  padding: 16px 30px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+.detail-button:hover {
+  background: #49382c;
+}
+
+.benefits {
+  background: #f0e8dd;
+  padding: 80px 8%;
+  text-align: center;
+}
+.benefits > .subtitle {
+  color: #a88768;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+.benefits h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 45px;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.benefit-card {
+  background: #faf7f2;
+  padding: 35px 25px;
+}
+.benefit-card span {
+  color: #a88768;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+.benefit-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 18px 0 12px;
+}
+.benefit-card p {
+  color: #817469;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer {
+  background: #49382c;
+  color: #f5eee5;
+  text-align: center;
+  padding: 45px 20px;
+}
+.footer .logo {
+  color: #f5eee5;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+.footer p {
+  color: #d2c2b2;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+  .detail-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 60px 7%;
+  }
+  .detail-image img {
+    height: 350px;
+  }
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .nav-links a {
+    font-size: 12px;
+  }
+  .detail-hero {
+    min-height: 330px;
+  }
+  .detail-hero h1 {
+    font-size: 42px;
+  }
+  .detail-text h2,
+  .benefits h2 {
+    font-size: 32px;
+  }
+}/*# sourceMappingURL=details.css.map */
